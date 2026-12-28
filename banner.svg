@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <radialGradient id="g" cx="70%" cy="37%" r="80%"><stop stop-color="#232427"/><stop offset="1" stop-color="#08090b"/></radialGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#f4f4f6" stroke-width="1" opacity=".035"/></pattern>
+ <linearGradient id="light"><stop stop-color="#b3b3b5"/><stop offset=".44" stop-color="#fafafa"/><stop offset="1" stop-color="#929398"/></linearGradient>
+</defs>
+<rect width="1200" height="360" rx="4" fill="url(#g)"/><rect width="1200" height="360" rx="4" fill="url(#grid)"/>
+<path d="M30 30H90 M30 30V90 M1170 30H1110 M1170 30V90 M30 330H90 M30 330V270 M1170 330H1110 M1170 330V270" fill="none" stroke="#8c8d90" opacity=".6" stroke-width="1.5"/>
+<g opacity=".11" stroke="#e9e9ea" fill="none"><circle cx="1010" cy="180" r="115"/><circle cx="1010" cy="180" r="95"/><path d="M830 180H1190 M1010 5V355"/></g>
+<g fill="url(#light)"><path d="M1003 78H1017V282H1003Z"/><path d="M952 131H1068V145H952Z"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="66" y="84" font-size="13" fill="#9c9b9d" letter-spacing="5">INDEPENDENT GAME DEVELOPMENT</text>
+ <text x="58" y="188" font-size="86" font-weight="800" fill="#f3f3f3" letter-spacing="-2">BLXCKL1GHT</text>
+ <rect x="66" y="215" width="84" height="2" fill="#e1e1e4"/>
+ <text x="66" y="252" font-size="18" fill="#c6c6c9" letter-spacing="4">BUILDING WORLDS IN THE DARK</text>
+ <text x="66" y="306" font-size="13" fill="#78797d" letter-spacing="4">SOFT STATIC STUDIO</text>
+</g>
+</svg>
