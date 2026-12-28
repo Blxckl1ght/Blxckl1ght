@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Blxckl1ght/Blxckl1ght** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![BLXCKL1GHT](banner.svg)
 
-Here are some ideas to get you started:
+**GAME DEVELOPER**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build worlds that feel real and tell stories that stay with you
+
+<br>
+
+**CURRENT FOCUS**
+
+Atmospheric cooperative horror
+
+Realistic environments · Interactive worlds · Game systems
+
+<br>
+
+**TOOLS**
+
+Godot · C# · GDScript · Blender
+
+<br>
+
+<sub>SOFT STATIC STUDIO</sub>
+
+</div>
